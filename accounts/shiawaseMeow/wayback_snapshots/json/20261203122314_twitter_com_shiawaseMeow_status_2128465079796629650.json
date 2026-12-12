@@ -1,0 +1,183 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2128464781137039360"
+      ]
+    },
+    "author_id": "2603784802",
+    "conversation_id": "2128465079796629650",
+    "created_at": "2026-12-03T12:23:14.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T13:23:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128465079796629650"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/zBy3nNCj8U",
+          "end": 32,
+          "expanded_url": "https://x.com/shiawaseMeow/status/2128465079796629650/video/1",
+          "media_key": "13_2128464781137039360",
+          "start": 9,
+          "url": "https://t.co/zBy3nNCj8U"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128465079796629650",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2128464781137039360"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "其实我理解你的痛 https://t.co/zBy3nNCj8U"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 9103,
+        "height": 2560,
+        "media_key": "13_2128464781137039360",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2128464781137039360/img/rIcppNB2HDdtxmZ1.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128464781137039360/vid/avc1/320x568/OohXnWJcqmPj6-DZ.mp4?tag=14"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128464781137039360/vid/avc1/480x852/Nz98XxMhCiAGzsau.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128464781137039360/vid/avc1/720x1280/ZSNDmTeMfo_ROOrR.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2128464781137039360/pl/EIFs9xQcUya-39Z3.m3u8?tag=14"
+          }
+        ],
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2128464781137039360"
+          ]
+        },
+        "author_id": "2603784802",
+        "conversation_id": "2128465079796629650",
+        "created_at": "2026-12-03T12:23:14.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T13:23:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128465079796629650"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/zBy3nNCj8U",
+              "end": 32,
+              "expanded_url": "https://x.com/shiawaseMeow/status/2128465079796629650/video/1",
+              "media_key": "13_2128464781137039360",
+              "start": 9,
+              "url": "https://t.co/zBy3nNCj8U"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128465079796629650",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2128464781137039360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "其实我理解你的痛 https://t.co/zBy3nNCj8U"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2014-06-12T12:55:11.000Z",
+        "description": "我是姬和酱呀♡\n盗用禁止🚫",
+        "id": "2603784802",
+        "is_identity_verified": false,
+        "location": "🚪188/288/520/1314纯绿陪聊",
+        "most_recent_tweet_id": "2128465079796629650",
+        "name": "姬和酱",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2603784802/1725375976",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2068649812048982016/TTM5l_or_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16160,
+          "following_count": 157,
+          "like_count": 1967,
+          "listed_count": 33,
+          "media_count": 385,
+          "tweet_count": 1576
+        },
+        "url": "",
+        "username": "shiawaseMeow",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114264986340204544",
+        "3_2114264986348564480"
+      ]
+    },
+    "author_id": "2603784802",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2114265072558289346",
+    "created_at": "2026-10-25T07:57:29.000Z",
+    "display_text_range": [
+      0,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T08:57:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114265072558289346"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/OMGnwqjuMO",
+          "end": 38,
+          "expanded_url": "https://x.com/shiawaseMeow/status/2114265072558289346/photo/1",
+          "media_key": "3_2114264986340204544",
+          "start": 15,
+          "url": "https://t.co/OMGnwqjuMO"
+        },
+        {
+          "display_url": "pic.x.com/OMGnwqjuMO",
+          "end": 38,
+          "expanded_url": "https://x.com/shiawaseMeow/status/2114265072558289346/photo/1",
+          "media_key": "3_2114264986348564480",
+          "start": 15,
+          "url": "https://t.co/OMGnwqjuMO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114265072558289346",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2114264986340204544"
+      },
+      {
+        "media_key": "3_2114264986348564480"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "a10通关了……我是最强储君 https://t.co/OMGnwqjuMO"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1080,
+        "media_key": "3_2114264986340204544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVdgzZ_aoAA7yND.jpg",
+        "width": 1920
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2114264986348564480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVdgzaBaMAAE48z.jpg",
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114264986340204544",
+            "3_2114264986348564480"
+          ]
+        },
+        "author_id": "2603784802",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2114265072558289346",
+        "created_at": "2026-10-25T07:57:29.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T08:57:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114265072558289346"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/OMGnwqjuMO",
+              "end": 38,
+              "expanded_url": "https://x.com/shiawaseMeow/status/2114265072558289346/photo/1",
+              "media_key": "3_2114264986340204544",
+              "start": 15,
+              "url": "https://t.co/OMGnwqjuMO"
+            },
+            {
+              "display_url": "pic.x.com/OMGnwqjuMO",
+              "end": 38,
+              "expanded_url": "https://x.com/shiawaseMeow/status/2114265072558289346/photo/1",
+              "media_key": "3_2114264986348564480",
+              "start": 15,
+              "url": "https://t.co/OMGnwqjuMO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114265072558289346",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114264986340204544"
+          },
+          {
+            "media_key": "3_2114264986348564480"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "a10通关了……我是最强储君 https://t.co/OMGnwqjuMO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2014-06-12T12:55:11.000Z",
+        "description": "我是姬和酱呀♡\n盗用禁止🚫",
+        "id": "2603784802",
+        "is_identity_verified": false,
+        "location": "🚪188/288/520/1314只接纯绿",
+        "most_recent_tweet_id": "2114265072558289346",
+        "name": "姬和酱",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2603784802/1725375976",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2068649812048982016/TTM5l_or_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16243,
+          "following_count": 155,
+          "like_count": 2143,
+          "listed_count": 33,
+          "media_count": 377,
+          "tweet_count": 1567
+        },
+        "url": "",
+        "username": "shiawaseMeow",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

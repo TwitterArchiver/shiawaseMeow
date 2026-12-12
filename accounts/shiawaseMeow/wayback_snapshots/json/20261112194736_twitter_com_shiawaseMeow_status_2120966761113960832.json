@@ -1,0 +1,183 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2120966519320727552"
+      ]
+    },
+    "author_id": "2603784802",
+    "conversation_id": "2120966761113960832",
+    "created_at": "2026-11-12T19:47:36.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T20:47:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120966761113960832"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/eeXRDCm6Ly",
+          "end": 31,
+          "expanded_url": "https://x.com/shiawaseMeow/status/2120966761113960832/video/1",
+          "media_key": "13_2120966519320727552",
+          "start": 8,
+          "url": "https://t.co/eeXRDCm6Ly"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120966761113960832",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2120966519320727552"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我说储君王朝了 https://t.co/eeXRDCm6Ly"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 7333,
+        "height": 720,
+        "media_key": "13_2120966519320727552",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2120966519320727552/img/u5qu6WBLQxTrEByp.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120966519320727552/vid/avc1/480x270/P9OAclo6VXQVyPmG.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120966519320727552/vid/avc1/640x360/cNbS6sL-sxftwgUu.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120966519320727552/vid/avc1/1280x720/PTvdZnpl0zTcLyLx.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2120966519320727552/pl/EeZtgqbD6Ls_yDxb.m3u8?tag=14"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2120966519320727552"
+          ]
+        },
+        "author_id": "2603784802",
+        "conversation_id": "2120966761113960832",
+        "created_at": "2026-11-12T19:47:36.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T20:47:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120966761113960832"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/eeXRDCm6Ly",
+              "end": 31,
+              "expanded_url": "https://x.com/shiawaseMeow/status/2120966761113960832/video/1",
+              "media_key": "13_2120966519320727552",
+              "start": 8,
+              "url": "https://t.co/eeXRDCm6Ly"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120966761113960832",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2120966519320727552"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我说储君王朝了 https://t.co/eeXRDCm6Ly"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2014-06-12T12:55:11.000Z",
+        "description": "我是姬和酱呀♡\n盗用禁止🚫",
+        "id": "2603784802",
+        "is_identity_verified": false,
+        "location": "🚪188/288/520/1314只接纯绿",
+        "most_recent_tweet_id": "2120966761113960832",
+        "name": "姬和酱",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2603784802/1725375976",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2068649812048982016/TTM5l_or_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16205,
+          "following_count": 156,
+          "like_count": 2140,
+          "listed_count": 33,
+          "media_count": 382,
+          "tweet_count": 1572
+        },
+        "url": "",
+        "username": "shiawaseMeow",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

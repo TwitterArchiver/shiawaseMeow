@@ -1,0 +1,183 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2122997128683573248"
+      ]
+    },
+    "author_id": "2603784802",
+    "conversation_id": "2122997466350153944",
+    "created_at": "2026-11-18T10:16:54.000Z",
+    "display_text_range": [
+      0,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T11:16:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122997466350153944"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/IwyHiZJN05",
+          "end": 60,
+          "expanded_url": "https://x.com/shiawaseMeow/status/2122997466350153944/video/1",
+          "media_key": "13_2122997128683573248",
+          "start": 37,
+          "url": "https://t.co/IwyHiZJN05"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122997466350153944",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2122997128683573248"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "啊啊，是这样啊，原来我一直喜欢着她，为什么事到如今才意识到这份感情呢…… https://t.co/IwyHiZJN05"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 8522,
+        "height": 2560,
+        "media_key": "13_2122997128683573248",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2122997128683573248/img/IYBoGX3aQNj8C-xL.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122997128683573248/vid/avc1/320x568/ryDH1zVh48dY-HNy.mp4?tag=14"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122997128683573248/vid/avc1/480x852/gzbveS9jbk_9vyDq.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122997128683573248/vid/avc1/720x1280/jC-Aqky6uC_rD87Z.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2122997128683573248/pl/NEhei096wQKFlYDK.m3u8?tag=14"
+          }
+        ],
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122997128683573248"
+          ]
+        },
+        "author_id": "2603784802",
+        "conversation_id": "2122997466350153944",
+        "created_at": "2026-11-18T10:16:54.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T11:16:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122997466350153944"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/IwyHiZJN05",
+              "end": 60,
+              "expanded_url": "https://x.com/shiawaseMeow/status/2122997466350153944/video/1",
+              "media_key": "13_2122997128683573248",
+              "start": 37,
+              "url": "https://t.co/IwyHiZJN05"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122997466350153944",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2122997128683573248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "啊啊，是这样啊，原来我一直喜欢着她，为什么事到如今才意识到这份感情呢…… https://t.co/IwyHiZJN05"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2014-06-12T12:55:11.000Z",
+        "description": "我是姬和酱呀♡\n盗用禁止🚫",
+        "id": "2603784802",
+        "is_identity_verified": false,
+        "location": "🚪188/288/520/1314只接纯绿",
+        "most_recent_tweet_id": "2122997466350153944",
+        "name": "姬和酱",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2603784802/1725375976",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2068649812048982016/TTM5l_or_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16194,
+          "following_count": 157,
+          "like_count": 2134,
+          "listed_count": 33,
+          "media_count": 383,
+          "tweet_count": 1574
+        },
+        "url": "",
+        "username": "shiawaseMeow",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
